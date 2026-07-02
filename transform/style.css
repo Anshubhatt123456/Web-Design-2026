@@ -1,0 +1,22 @@
+.box {
+    width: 100px;
+    height: 100px;
+    background: red;
+    margin-bottom: 20px;
+    border: 1px solid black;
+    transition: all linear 0.5s;
+
+}
+#transform:hover{
+    transform: translate(40px, 20px);
+}
+#scale:hover{
+transform: scale(0.5);
+}
+#skew:hover{
+    transform: skew(-10deg, 20deg);
+}
+#rotate:hover{
+    transform: rotate(60deg);
+    background: yellow;
+}

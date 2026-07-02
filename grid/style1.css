@@ -1,0 +1,21 @@
+* {
+    margin-top: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    height: 100vh;
+    grid-template-rows: auto 1fr auto;
+}
+
+body>* {
+    border: 5px solid red;
+}
+#box1{
+  
+}

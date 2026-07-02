@@ -1,0 +1,16 @@
+ body {
+     background-color: rgb(205, 199, 199);
+ }
+
+ p {
+     color: red;
+ }
+
+ #two {
+     font-weight: bold;
+ }
+
+
+ .one {
+     font-style: italic;
+ }

@@ -1,0 +1,41 @@
+body{
+    background-color: gray;
+    text-align: center;
+}
+span{
+        color: #038e43;
+}
+h2{
+    text-align: center;
+        font-weight: 700;
+        font-size: 2rem;
+        line-height: 40px;
+}
+#one{
+    text-align: center;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1.25rem;
+    line-height: 28px;
+    letter-spacing: 0;
+}
+div{
+    background-color: white;
+    width:400px;
+    display: inline-block;
+}
+
+#box1{
+    width: 100%;
+    display: block;
+    background-color: white;
+    border: 1px solid black;
+    font-size: 34px;
+}
+#box2{
+    background-color: black;
+    border: 1px solid white;
+    font-size: 14px;
+    color: white;
+}

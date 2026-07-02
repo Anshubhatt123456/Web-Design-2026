@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #331863;
+
+}
+@media (max-width: 700px)
+  .flex>nav {
+    display: none;
+}
+
+#box {
+  margin-top: auto;
+  margin-right: auto;
+  width: 80%;
+}
+
+body {
+  font-family: Arial;
+  background: linear-gradient(to left, black, white);
+}
+
+header nav {
+  display: flex
+}
+
+.bnt {
+  padding: 10px 15px;
+  display: flex;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.w60 {
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#intro {
+  text-align: center;
+  background: #331863;
+  color: white;
+}
+
+section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+solution {
+  background-color: #331863;
+  color: white;
+
+}
+
+@media (min-width: 700px) and (max-width: 1400px) {
+  .flex>nav {
+    display: none;
+  }
+@media (max-width: 700px) {
+  .flex>nav {
+    display: none;
+}
+
+.solution span {
+  border: 2px solid #807f81;
+  padding: 5px 10px;
+  color: rgb(0, 0, 0);
+  display: inline-block;
+  /* IMPORTANT */
+  border-radius: 8px;
+
+}
+
+#solution {
+  text-align: center;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #ff0000;
+  color: black;
+  border: 2px solid #807f81;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #000000;
+  color: white;
+}
+.box1
+{
+  width: 80%;
+  height: 100px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #000000;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+.box2
+{
+  margin-top: 20px;
+  width: 80%;
+  height: 100px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #000000;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+#problem{
+  display: flex;
+  justify-content: center;
+
+
+}

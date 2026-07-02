@@ -1,0 +1,13 @@
+#background {
+    background-color: #D8E4F7;
+
+}
+a{
+    text-decoration: none;
+}
+.accordion-body:hover{
+   background-color: #A7C2EE;
+}
+
+.accordion-item>.accordion-header .accordion-button{
+    background: white;

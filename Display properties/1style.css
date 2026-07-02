@@ -1,0 +1,29 @@
+h2{
+    font-family: "Inter", Sans-serif;
+    font-weight: 700;
+    text-align: center;
+        font-size: 2rem;
+        line-height: 40px;
+}
+body{
+    background-color: #eef7f9;
+    text-align: center;
+
+}
+div{
+    background-color: #FFFFFF;
+    width:400px;
+    display: inline-block;
+    margin: 10px;
+}
+h3{
+    font-family: "Inter", Sans-serif;
+    font-weight: 700;
+    text-align: left;
+}
+p{
+    font-family: "Inter", Sans-serif;
+    text-align: left;
+    letter-spacing: 0;
+}
+     

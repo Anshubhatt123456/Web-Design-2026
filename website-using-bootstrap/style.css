@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#bgimage {
+    background: url(/website-using-bootstrap/1649333348291984962.jpg.png);
+    background-size: cover;
+    margin-bottom: 115px;
+}
+#one{
+    padding-top: 235px;
+    padding-bottom:235px;
+}
+#one h1{
+    padding-bottom: 30px;
+}
+#one a{
+    margin-top:50px;
+}
+#two{
+    display: flex;
+}
+#three{
+    background-color: #EEF2F6;
+}
+
+#three h2{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+}
+
+}
+#logo{
+    margin-right: 100px;
+}

@@ -1,0 +1,19 @@
+#feature{
+    background-color: #f3fcff;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.feature{
+   background-color: white;
+   width: calc(33.33% - 20px);
+   margin: 10px;
+}
+.features{
+    display: flex;
+    flex-wrap : wrap;
+}
+.container{
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}

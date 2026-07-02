@@ -1,0 +1,55 @@
+body{
+    background: rgb(148, 60, 241);
+    text-align: center;
+    justify-content: center;
+}
+.container{
+    width:380px;
+    height:620px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    margin: 50px auto;
+    
+}
+#first{
+    color: silver;
+    font-size: 20px;
+    text-align: center;
+    padding-top: 10px;
+    margin-top: 0px;
+}
+.home{
+    background:#f0e8ff;
+    padding:15px;
+    font-size:20px;
+    color:purple;
+    margin-top:20px;
+   text-align:left;
+   display:flex; 
+   align-items: center;
+}
+.threeinone{
+    padding:15px;
+    font-size:20px;
+    margin-top:20px;
+   text-align:left;
+   display:flex; 
+   align-items: center;
+}
+.logo img{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+}
+.logo h2{
+    margin-top:10px;
+    color:#444;
+    font-size:24px;
+}
+#botton{
+    border: #000000;
+    background-color: rgb(0, 0, 0);
+    color: #ffffff;
+    width: 50px;;
+}
